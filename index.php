@@ -10,19 +10,28 @@
     <div class="container">
         <div class="topbar">
             <div class="top-bar-left">
-                <img src="FlashCardd.png" alt="FlashCardd" class="logo">
+                <img src="images/FlashCardd.png" alt="FlashCardd" class="logo">
             </div>
             <div class="top-bar-right">
-                <img src="profile.png" alt="user-img" class="profile-pic">
+                <img src="images/profile.png" alt="user-img" class="profile-pic">
                 <button>Log out</button>
             </div>
         </div>
         <div class="main">
-                
+           <div class="Container1">
+                <h1>Some bs description</h1>
+           </div>
+           <div class="recents">
+                Recent flashcards
+                <div class="card-container">
+                </div>
+           </div>
+           <div class="create-card">
+                <button>+</button>
+                <h3>Create a new project</h3>
+                <p>Start by adding your first set of flashcards!</p>
+           </div>     
         </div>
     </div>
-    <?php
-    
-    ?>
 </body>
 </html>
