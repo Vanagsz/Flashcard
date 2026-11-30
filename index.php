@@ -1,3 +1,13 @@
+<?php
+    session_start();
+    if(!isset($_SESSION['user'])){
+        header("location: login.php"); exit();
+    }
+    if(isset($_GET['logout'])){
+        unset($_SESSION['user']);
+        header("location: login.php"); exit();
+    }   
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,7 +24,9 @@
             </div>
             <div class="top-bar-right">
                 <img src="images/profile.png" alt="user-img" class="profile-pic">
-                <button>Log out</button>
+                <a href="?logout">
+                    Logout
+                </a>
             </div>
         </div>
         <div class="main">
@@ -27,7 +39,7 @@
                 </div>
            </div>
            <div class="create-card">
-                <button>+</button>
+                <button onclick="window.location.href='create.php'">+</button>
                 <h3>Create a new project</h3>
                 <p>Start by adding your first set of flashcards!</p>
            </div>     

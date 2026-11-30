@@ -113,7 +113,7 @@ body{
 }
 
 /*Login/Logout poga*/
-.top-bar-right button {
+.top-bar-right a {
     padding: 17px 40px;
     border-radius: 50px;
     cursor: pointer;
@@ -127,16 +127,17 @@ body{
     text-transform: uppercase;
     font-size: 15px;
     transition: all 0.5s ease;
+    text-decoration: none;
 }
 
-.top-bar-right button:hover {
+.top-bar-right a:hover {
     letter-spacing: 3px;
     background-color: rgb(93, 167, 255);
     color: hsl(0, 0%, 100%);
     box-shadow: rgb(93, 168, 255) 0px 7px 29px 0px;
 }
 
-.top-bar-right button:active {
+.top-bar-right a:active {
     letter-spacing: 3px;
     background-color: rgb(93, 167, 255);
     color: hsl(0, 0%, 100%);
@@ -153,11 +154,11 @@ body{
     width: 97%;
     min-height: 80vh; /* min-height so content can grow instead of overflowing */
     margin: 0px auto;
-    margin-top: 20px;
+    margin-top: 50px;
     gap: 10px;
 }
 .Container1{
-    height: 30%;
+    height: 20%;
     min-height: 150px;
     width: 100%;
     border-radius: 20px;
