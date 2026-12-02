@@ -38,11 +38,20 @@
         </section>
 
         <section class="create-card">
-            <button class="add-btn" onclick="window.location.href='create.php'" aria-label="Create a new project">+</button>
+            <button class="add-btn" onclick="openForm()" aria-label="Create a new project">+</button>
             <h3>Create a new project</h3>
             <p>Start by adding your first set of flashcards!</p>
         </section>
+        <div class="form-popup" id="myForm">
+            <form action="" class="form-container">
+                <h1>Create flashcard</h1>
+                <label for="card"><b>Input question amount.</b></label>
+                <input type="text" placeholder="Amount of cards" name="card" required id="amount">
+                <button type="button" class="btn">Next</button>
+                <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+            </form>
+        </div>
     </main>
-
 </body>
 </html>
+<script src="createcard.js"></script>
